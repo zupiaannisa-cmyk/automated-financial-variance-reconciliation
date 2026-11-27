@@ -1,0 +1,4 @@
+Invoice_ID,Month,Department,Vendor,Amount_USD,Status,Is_Duplicate
+INV-1013,2025-04,Marketing,Google Workspace,2643.28,Posted,True
+INV-1046,2025-12,Marketing,Google Workspace,1796.65,Posted,True
+INV-1089,2025-11,IT & Infrastructure,DHL Logistics,8589.16,Posted,True
